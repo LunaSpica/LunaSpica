@@ -11,7 +11,7 @@
   ·
   <a href="https://space.bilibili.com/475301366">B 站</a>
 </p>
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=LunaSpica)](https://github.com/stats-organization/github-stats-extended)
 
 ## 代表项目
 
