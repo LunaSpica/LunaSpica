@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="238" viewBox="0 0 495 238" role="img" aria-label="GitHub stats">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="262" viewBox="0 0 495 262" role="img" aria-label="GitHub stats">
 <title>GitHub stats</title>
 <style>.sans{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif}</style>
-<rect width="495" height="238" rx="10" fill="#241D1B"/>
+<rect width="495" height="262" rx="10" fill="#241D1B"/>
 <text x="25" y="38" class="sans" font-size="20" font-weight="700" fill="#F4EAE3">GitHub stats</text>
 <line x1="25" y1="52" x2="470" y2="52" stroke="#4A3A35" stroke-width="1"/>
 <polygon points="33.0,73.2 34.9,78.1 40.1,78.4 36.0,81.7 37.4,86.8 33.0,83.9 28.6,86.8 30.0,81.7 25.9,78.4 31.1,78.1" fill="#E0736B"/>
 <text x="50" y="86.0" class="sans" font-size="15" fill="#C6A9A0">Stars earned</text>
-<text x="470" y="86.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">—</text>
-<line x1="25.0" y1="106.7" x2="41.0" y2="106.7" stroke="#E0736B" stroke-width="1.8" stroke-linecap="round"/><circle cx="33.0" cy="106.7" r="4.2" fill="#241D1B" stroke="#E0736B" stroke-width="1.8"/>
-<text x="50" y="112.0" class="sans" font-size="15" fill="#C6A9A0">Total commits</text>
-<text x="470" y="112.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">—</text>
-<circle cx="28.5" cy="127.7" r="2.2" fill="none" stroke="#E0736B" stroke-width="1.6"/><circle cx="28.5" cy="137.7" r="2.2" fill="none" stroke="#E0736B" stroke-width="1.6"/><circle cx="37.5" cy="137.7" r="2.2" fill="none" stroke="#E0736B" stroke-width="1.6"/><line x1="28.5" y1="129.9" x2="28.5" y2="135.5" stroke="#E0736B" stroke-width="1.6"/><path d="M 37.5 135.5 V 131.7 Q 37.5 127.7 33.5 127.7 H 30.7" fill="none" stroke="#E0736B" stroke-width="1.6" stroke-linecap="round"/>
-<text x="50" y="138.0" class="sans" font-size="15" fill="#C6A9A0">Total PRs</text>
-<text x="470" y="138.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">—</text>
-<circle cx="33.0" cy="158.7" r="6.5" fill="none" stroke="#E0736B" stroke-width="1.6"/><circle cx="33.0" cy="158.7" r="1.7" fill="#E0736B"/>
-<text x="50" y="164.0" class="sans" font-size="15" fill="#C6A9A0">Total issues</text>
-<text x="470" y="164.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">—</text>
-<rect x="27.0" y="177.7" width="12" height="14" rx="2" fill="none" stroke="#E0736B" stroke-width="1.6"/><line x1="27.0" y1="182.2" x2="39.0" y2="182.2" stroke="#E0736B" stroke-width="1.6"/>
-<text x="50" y="190.0" class="sans" font-size="15" fill="#C6A9A0">Public repos</text>
-<text x="470" y="190.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">—</text>
-<circle cx="33.0" cy="207.7" r="3" fill="none" stroke="#E0736B" stroke-width="1.6"/><path d="M 26.5 217.2 Q 33.0 210.2 39.5 217.2" fill="none" stroke="#E0736B" stroke-width="1.6" stroke-linecap="round"/>
-<text x="50" y="216.0" class="sans" font-size="15" fill="#C6A9A0">Followers</text>
-<text x="470" y="216.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">—</text>
+<text x="470" y="86.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">1</text>
+<line x1="25.0" y1="111.5" x2="41.0" y2="111.5" stroke="#E0736B" stroke-width="1.8" stroke-linecap="round"/><circle cx="33.0" cy="111.5" r="4.2" fill="#241D1B" stroke="#E0736B" stroke-width="1.8"/>
+<text x="50" y="116.8" class="sans" font-size="15" fill="#C6A9A0">Total commits</text>
+<text x="470" y="116.8" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">116</text>
+<circle cx="28.5" cy="137.3" r="2.2" fill="none" stroke="#E0736B" stroke-width="1.6"/><circle cx="28.5" cy="147.3" r="2.2" fill="none" stroke="#E0736B" stroke-width="1.6"/><circle cx="37.5" cy="147.3" r="2.2" fill="none" stroke="#E0736B" stroke-width="1.6"/><line x1="28.5" y1="139.5" x2="28.5" y2="145.1" stroke="#E0736B" stroke-width="1.6"/><path d="M 37.5 145.1 V 141.3 Q 37.5 137.3 33.5 137.3 H 30.7" fill="none" stroke="#E0736B" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="147.6" class="sans" font-size="15" fill="#C6A9A0">Total PRs</text>
+<text x="470" y="147.6" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">20</text>
+<circle cx="33.0" cy="173.1" r="6.5" fill="none" stroke="#E0736B" stroke-width="1.6"/><circle cx="33.0" cy="173.1" r="1.7" fill="#E0736B"/>
+<text x="50" y="178.4" class="sans" font-size="15" fill="#C6A9A0">Total issues</text>
+<text x="470" y="178.4" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">2</text>
+<rect x="27.0" y="196.9" width="12" height="14" rx="2" fill="none" stroke="#E0736B" stroke-width="1.6"/><line x1="27.0" y1="201.4" x2="39.0" y2="201.4" stroke="#E0736B" stroke-width="1.6"/>
+<text x="50" y="209.2" class="sans" font-size="15" fill="#C6A9A0">Public repos</text>
+<text x="470" y="209.2" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">9</text>
+<circle cx="33.0" cy="231.7" r="3" fill="none" stroke="#E0736B" stroke-width="1.6"/><path d="M 26.5 241.2 Q 33.0 234.2 39.5 241.2" fill="none" stroke="#E0736B" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="240.0" class="sans" font-size="15" fill="#C6A9A0">Followers</text>
+<text x="470" y="240.0" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#F4EAE3">0</text>
 </svg>
