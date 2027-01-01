@@ -26,7 +26,7 @@ jobs:
         uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: 'pacman'
+          games: 'bomberman'
           hide_month_labels: 'false'
 
       - name: Push SVGs to the output branch
@@ -41,6 +41,8 @@ jobs:
           if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
             git fetch -q --depth 1 origin output
             git checkout -q -B output FETCH_HEAD
+            # Drop graphs from an earlier game choice so only the current ones remain.
+            git rm -q --ignore-unmatch -- '*-contribution-graph*.svg'
           else
             git checkout -q --orphan output
           fi
