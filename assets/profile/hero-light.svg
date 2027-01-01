@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="320" viewBox="0 0 832 320" role="img" aria-label="Hi there, Hozuki">
+role="img" aria-label="Hi there, I'm Hozuki">
+<title>Hi there, I'm Hozuki</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FBF1EA"/><stop offset="1" stop-color="#FFFCFA"/></linearGradient></defs>
+<style>.sans{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif}.mono{font-family:ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace;white-space:pre}</style>
+<rect width="832" height="320" rx="18" fill="url(#bg)"/>
+<path d="M 410 48 A 16 16 0 0 0 410 80 A 20 20 0 0 1 410 48 Z" fill="#CB5951" transform="rotate(-35 410 64)"/>
+<path d="M 356 37 Q 356 42 361 42 Q 356 42 356 47 Q 356 42 351 42 Q 356 42 356 37 Z" fill="#CB5951" opacity="0.85"/>
+<path d="M 322 71 Q 322 74 325 74 Q 322 74 322 77 Q 322 74 319 74 Q 322 74 322 71 Z" fill="#CB5951" opacity="0.6"/>
+<path d="M 436 100 Q 436 104 440 104 Q 436 104 436 108 Q 436 104 432 104 Q 436 104 436 100 Z" fill="#CB5951" opacity="0.7"/>
+<path d="M 392 103.5 Q 392 106 394.5 106 Q 392 106 392 108.5 Q 392 106 389.5 106 Q 392 106 392 103.5 Z" fill="#CB5951" opacity="0.5"/>
+<rect x="467" y="53" width="326" height="228" rx="18" fill="#B5413A" opacity="0.12"/>
+<rect x="462" y="46" width="326" height="228" rx="18" fill="#FFFFFF" stroke="#E6D3C8"/>
+<circle cx="490" cy="67" r="6" fill="#FF5F56"/><circle cx="509" cy="67" r="6" fill="#FFBD2E"/><circle cx="528" cy="67" r="6" fill="#27C93F"/>
+<text x="547" y="72" class="mono" font-size="14" fill="#A08C82">main.rs</text>
+<text x="483" y="165" class="mono" font-size="14"><tspan fill="#B5413A">fn</tspan><tspan fill="#3A2E2A"> main() {</tspan></text>
+<text x="483" y="186" class="mono" font-size="14"><tspan fill="#3A2E2A">    println!(</tspan><tspan fill="#5E7249">"Hello, world!"</tspan><tspan fill="#3A2E2A">);</tspan></text>
+<text x="483" y="207" class="mono" font-size="14"><tspan fill="#3A2E2A">}</tspan></text>
+<text x="48" y="108" class="mono" font-size="20" font-weight="700" fill="#B5413A">$ whoami</text>
+<text x="48" y="170" class="sans" font-size="46" font-weight="800" fill="#322A28">Hi there,</text>
+<text x="48" y="227" class="sans" font-size="46" font-weight="800" fill="#322A28">I'm <tspan fill="#B5413A">Hozuki</tspan></text>
+</svg>
